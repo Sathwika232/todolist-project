@@ -1,0 +1,65 @@
+ body{
+    background-color: blanchedalmond;
+ }
+.data{
+    border: 0px;
+    margin-left: 530px;
+    
+
+}
+.row{
+     margin: 20px;
+     
+}
+.del-btn{
+      background-color: purple;
+      border: none;
+      border-radius: 30px;
+      padding: 10px 25px;
+      margin: 20px;
+      color:white;
+      font-size: larger;
+      font-weight: bolder;
+}
+.edit-btn{
+    background-color: pink;
+    border-radius: 30px;
+    border :none;
+    padding: 10px 25px;
+    margin : 20px;
+    font-size: larger;
+    font-weight: bolder;
+    
+}
+.list-head{
+    
+    margin-top: 20px;
+    font-weight: bolder;
+    font-style: italic;
+    padding-left: 700px;
+}
+.listed-tasks{
+    width:270px;
+    margin-left: 530px;
+    padding-left: 100px;
+    background-color: aquamarine;
+}
+h1{
+     padding-left: 0px;
+     
+}
+.add-btn{
+    border: 3px solid chocolate;
+    border-radius: 30px;
+    padding: 15px 25px;
+    background-color: yellowgreen;
+    
+
+}
+.form-data{
+    margin-left: 20px;
+}
+.task-info{
+    font-weight: bolder;
+    font-size: larger;
+}
